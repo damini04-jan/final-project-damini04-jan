@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "896205487523",
+    "firebase_url": "https://firebase-pft-default-rtdb.firebaseio.com",
+    "project_id": "firebase-pft",
+    "storage_bucket": "firebase-pft.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896205487523:android:13ce9410d10a623f6fee16",
+        "android_client_info": {
+          "package_name": "com.example.personal_finance_tracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "896205487523-25smf1dml9379nf5gf2ropfm45ikncvb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8nicHDJlBybtMO1HMeYtpHLSA7o0wuAA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "896205487523-25smf1dml9379nf5gf2ropfm45ikncvb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "896205487523-m6f9tcd0608nrbglgq2jkpp538jqqcrg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.personalFinanceTracker"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
